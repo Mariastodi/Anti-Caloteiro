@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anti Caloteiro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="receipt">
+    <div class="perf perf-top"></div>
+
+    <header class="header">
+      <h1>Anti Caloteiro</h1>
+      <p class="subtitle">confere se a conta bateu</p>
+    </header>
+
+    <div class="mode-switch" role="tablist">
+      <button type="button" class="active" data-mode="individual">Cada um no seu</button>
+      <button type="button" data-mode="igual">Dividir igual</button>
+    </div>
+
+    <section class="settings" id="settingsSection">
+      <div class="setting-row">
+        <label class="checkbox-label">
+          <input type="checkbox" id="coverEnabled">
+          <span>Cobrar couvert por pessoa</span>
+        </label>
+        <div class="money-input small">
+          <span>R$</span>
+          <input type="number" id="coverValue" placeholder="0,00" step="0.01" min="0" inputmode="decimal" disabled>
+        </div>
+      </div>
+      <div class="setting-row">
+        <label class="checkbox-label">
+          <input type="checkbox" id="serviceEnabled">
+          <span>Taxa de serviço - 10%</span>
+        </label>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="people">
+      <h2>Quem tá na mesa</h2>
+      <div id="peopleList"></div>
+      <button type="button" class="add-btn" id="addPerson">+ adicionar pessoa</button>
+    </section>
+
+    <div class="divider" id="billDivider"></div>
+    <section class="total-check" id="billSection">
+      <label for="billTotal" class="bill-label">Valor total da conta</label>
+      <div class="money-input">
+        <span>R$</span>
+        <input type="number" id="billTotal" placeholder="0,00" step="0.01" min="0" inputmode="decimal">
+      </div>
+    </section>
+
+    <div class="divider"></div>
+    <section class="results" id="results"></section>
+
+    <div class="perf perf-bottom"></div>
+  </main>
+
+  <p class="credit">Feito pra resolver a eterna dúvida da rodada</p>
+  <script src="script.js"></script>
+</body>
+</html>
